@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2026-11-29T10:30:00",
+        "agent": "Windows-PC",
+        "rule_id": "5710",
+        "severity": 10,
+        "description": "Multiple failed login attempts detected",
+        "source_ip": "192.168.1.105",
+        "threat_classification": "HIGH"
+    },
+    {
+        "timestamp": "2026-11-29T11:30:00",
+        "agent": "Windows-PC",
+        "rule_id": "5710",
+        "severity": 10,
+        "description": "Multiple failed login attempts detected",
+        "source_ip": "192.168.1.105",
+        "threat_classification": "HIGH"
+    }
+]
